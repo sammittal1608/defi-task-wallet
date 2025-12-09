@@ -9,7 +9,9 @@ import Footer from "../../components/footer";
 function Blog() {
 	return (
 		<div>
-			<div className="header_section">
+			<div 
+				className="header_section"
+			>
 				<Header />
 			</div>
 			<BlogSection />

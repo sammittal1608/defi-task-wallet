@@ -36,7 +36,9 @@ function ServicesSection() {
                     <div className="col-md-12">
                         <div className="services_main">
                             <hr className="border" />
-                            <h1 className="services_taital">Services We Provide</h1>
+                            <h1 className="services_taital">
+                                Services We Provide
+                            </h1>
                             <hr className="border" />
                         </div>
                     </div>
@@ -48,8 +50,12 @@ function ServicesSection() {
                                 <div className="icon_img">
                                     <img src={service.imgSrc} alt={service.title} />
                                 </div>
-                                <h3 className="bitcoin_text">{service.title}</h3>
-                                <p className="services_text">{service.description}</p>
+                                <h3 className="bitcoin_text">
+                                    {service.title}
+                                </h3>
+                                <p className="services_text">
+                                    {service.description}
+                                </p>
                                 <div className={`readmore_btn ${service.active ? 'active' : ''}`}>
                                     <a href="#">Read More</a>
                                 </div>

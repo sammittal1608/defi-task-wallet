@@ -31,8 +31,12 @@ function FeaturesSection() {
             <div className="container">
                 <div className="row">
                     <div className="col-md-12">
-                        <h6 className="features_text">The Cryptocurrency</h6>
-                        <h1 className="features_taital">AWESOME FACTS</h1>
+                        <h6 className="features_text">
+                            The Cryptocurrency
+                        </h6>
+                        <h1 className="features_taital">
+                            AWESOME FACTS
+                        </h1>
                     </div>
                 </div>
                 <div className="features_section_2">
@@ -40,10 +44,17 @@ function FeaturesSection() {
                         {facts.map((fact, index) => (
                             <div className="col-md-4" key={index}>
                                 <div className="icon_4">
-                                    <img src={fact.imgSrc} alt={fact.text} />
-                                    <span className="padding15">{fact.number}</span>
+                                    <img 
+                                        src={fact.imgSrc} 
+                                        alt={fact.text} 
+                                    />
+                                    <span className="padding15">
+                                        {fact.number}
+                                    </span>
                                 </div>
-                                <h6 className="project_text">{fact.text}</h6>
+                                <h6 className="project_text">
+                                    {fact.text}
+                                </h6>
                             </div>
                         ))}
                     </div>

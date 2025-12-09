@@ -41,7 +41,9 @@ function TeamSection() {
                     <div className="col-md-12">
                         <div className="team_main">
                             <hr className="border" />
-                            <h1 className="services_taital">Excellent Team Workers</h1>
+                            <h1 className="services_taital">
+                                Excellent Team Workers
+                            </h1>
                             <hr className="border" />
                         </div>
                     </div>

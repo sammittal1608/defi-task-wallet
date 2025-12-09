@@ -36,7 +36,9 @@ function ContactSection() {
             <div className="container">
                 <div className="row">
                     <div className="col-md-12">
-                        <h1 className="contact_taital">REQUEST A CALL BACK</h1>
+                        <h1 className="contact_taital">
+                            REQUEST A CALL BACK
+                        </h1>
                     </div>
                 </div>
                 <div className="contact_section_2">
@@ -104,7 +106,10 @@ function ContactSection() {
                         </div>
                         <div className="col-md-4">
                             <div className="contact_img">
-                                <img src={CoinImg} alt="Coin" />
+                                <img 
+                                    src={CoinImg} 
+                                    alt="Coin" 
+                                />
                             </div>
                         </div>
                     </div>

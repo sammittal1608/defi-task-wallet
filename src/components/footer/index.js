@@ -46,19 +46,25 @@ function Footer() {
                                 <ul>
                                     <li>
                                         <a href="#">
-                                            <span className="padding_left_10"><i className="fa fa-map-marker" aria-hidden="true"></i></span>
+                                            <span className="padding_left_10">
+                                                <i className="fa fa-map-marker" aria-hidden="true"></i>
+                                            </span>
                                             105 Todd Weaver Rd, Alto GA, 30510
                                         </a>
                                     </li>
                                     <li>
                                         <a href="#">
-                                            <span className="padding_left_10"><i className="fa fa-phone" aria-hidden="true"></i></span>
+                                            <span className="padding_left_10">
+                                                <i className="fa fa-phone" aria-hidden="true"></i>
+                                            </span>
                                             (802) 202-1022
                                         </a>
                                     </li>
                                     <li>
                                         <a href="#">
-                                            <span className="padding_left_10"><i className="fa fa-envelope" aria-hidden="true"></i></span>
+                                            <span className="padding_left_10">
+                                                <i className="fa fa-envelope" aria-hidden="true"></i>
+                                            </span>
                                             support@defiguard.com
                                         </a>
                                     </li>
@@ -77,7 +83,9 @@ function Footer() {
                                     name="email"
                                 ></textarea>
                                 <div className="subscribe_bt">
-                                    <a href="#"><i className="fa fa-arrow-right" aria-hidden="true"></i></a>
+                                    <a href="#">
+                                        <i className="fa fa-arrow-right" aria-hidden="true"></i>
+                                    </a>
                                 </div>
                             </div>
 

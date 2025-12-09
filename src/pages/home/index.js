@@ -15,7 +15,9 @@ import Footer from "../../components/footer";
 function Home() {
 	return (
 		<div>
-			<div className="header_section">
+			<div 
+				className="header_section"
+			>
 				<Header />
 				<Banner />
 			</div>

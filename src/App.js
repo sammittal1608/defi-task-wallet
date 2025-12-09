@@ -20,32 +20,25 @@ const router = createBrowserRouter([
   {
     path: "/",
     element: <Home />,
-  },
-  {
+  }, {
     path: "/services",
     element: <Services />,
-  },
-  {
+  }, {
     path: "/about",
     element: <About />,
-  },
-  {
+  }, {
     path: "/features",
     element: <Features />,
-  },
-  {
+  }, {
     path: "/team",
     element: <Team />,
-  },
-  {
+  }, {
     path: "/team",
     element: <Team />,
-  },
-  {
+  }, {
     path: "/blog",
     element: <Blog />,
-  },
-  {
+  }, {
     path: "/contact",
     element: <Contact />,
   },
@@ -54,7 +47,9 @@ const router = createBrowserRouter([
 function App() {
 
   return (
-    <RouterProvider router={router} />
+    <RouterProvider 
+      router={router} 
+    />
   );
 }
 

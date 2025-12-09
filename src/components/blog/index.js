@@ -36,7 +36,9 @@ function BlogSection() {
                     <div className="col-md-12">
                         <div className="work_main">
                             <hr className="border" />
-                            <h1 className="services_taital">How It Works</h1>
+                            <h1 className="services_taital">
+                                How It Works
+                            </h1>
                             <hr className="border" />
                         </div>
                         <p className="work_text">
@@ -63,7 +65,9 @@ function BlogSection() {
                         ))}
                     </div>
                     <div className="read_bt">
-                        <a href="#">Read More</a>
+                        <a href="#">
+                            Read More
+                        </a>
                     </div>
                 </div>
             </div>

@@ -10,7 +10,9 @@ import Footer from "../../components/footer";
 function Services() {
 	return (
 		<div>
-			<div className="header_section">
+			<div 
+				className="header_section"
+			>
 				<Header />
 			</div>
 			<ServicesSection />
