@@ -1,73 +1,103 @@
+.wallet-section {
+  width: 100%;
+  float: left;
+  background-color: #fefefd;
+  min-height: 60vh;
+  margin-bottom: 50px;
+}
+
 .wallet-container {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 80vh;
-  background-color: #f8f9fa;
-  padding: 20px;
+  width: 100%;
 }
 
 .wallet-card {
-  background: white;
-  border-radius: 15px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-  padding: 40px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 0px 20px 0px #dedede;
+  padding: 50px 30px;
   width: 100%;
-  max-width: 500px;
+  max-width: 600px;
   text-align: center;
+  border: 1px solid #d8d8d7;
 }
 
 .wallet-title {
   margin-bottom: 30px;
-  color: #333;
-  font-weight: 700;
+  color: #232222;
+  font-weight: bold;
+  font-family: 'Raleway', sans-serif;
+  font-size: 30px;
+  text-transform: uppercase;
 }
 
 .wallet-description {
-  color: #666;
-  margin-bottom: 20px;
+  color: #2d2c2c;
+  margin-bottom: 30px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
 }
 
-.connect-btn {
-  padding: 12px 30px;
-  font-size: 1.1rem;
-  border-radius: 50px;
-  transition: all 0.3s ease;
+/* Custom Button Style to match .readmore_btn a */
+.btn-custom-theme {
+  width: 100%;
+  font-size: 18px;
+  color: #fefefd;
+  background-color: #02a763;
+  text-align: center;
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  text-transform: uppercase;
+  font-family: 'Raleway', sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
 }
 
-.connect-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(0,123,255,0.3);
+.btn-custom-theme:hover {
+  background-color: #2d2c2c;
+  color: #fefefd;
+}
+
+.btn-custom-theme:disabled {
+  background-color: #94d3a2;
+  cursor: not-allowed;
 }
 
 .balance-card {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #02a763 0%, #018c52 100%);
   color: white;
-  padding: 20px;
-  border-radius: 12px;
-  margin-bottom: 30px;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  box-shadow: 0 5px 15px rgba(2, 167, 99, 0.2);
 }
 
 .balance-card .label {
-  font-size: 0.9rem;
-  opacity: 0.8;
+  font-size: 14px;
+  opacity: 0.9;
   text-transform: uppercase;
   letter-spacing: 1px;
+  font-family: 'Raleway', sans-serif;
 }
 
 .balance-amount {
   font-size: 2.5rem;
-  margin: 10px 0;
-  font-weight: 700;
+  margin: 15px 0;
+  font-weight: bold;
+  font-family: 'Raleway', sans-serif;
+  color: #ffffff;
 }
 
 .address-display {
   font-family: monospace;
-  background: rgba(255,255,255,0.2);
-  padding: 5px 10px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 15px;
   border-radius: 20px;
   display: inline-block;
-  font-size: 0.9rem;
+  font-size: 1rem;
   margin: 0;
 }
 
@@ -76,48 +106,41 @@
 }
 
 .send-section h4 {
-  margin-bottom: 20px;
-  color: #444;
-  border-bottom: 2px solid #eee;
-  padding-bottom: 10px;
+  margin-bottom: 25px;
+  color: #232222;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 15px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: bold;
+  font-size: 22px;
 }
 
 .form-group {
-  margin-bottom: 15px;
+  margin-bottom: 20px;
 }
 
 .form-group label {
   font-weight: 600;
-  color: #555;
-  margin-bottom: 5px;
+  color: #2d2c2c;
+  margin-bottom: 8px;
   display: block;
+  font-family: 'Poppins', sans-serif;
 }
 
 .form-control {
-  border-radius: 8px;
-  padding: 12px;
+  border-radius: 5px;
+  padding: 12px 15px;
   border: 1px solid #ddd;
+  height: auto;
+  font-family: 'Poppins', sans-serif;
 }
 
 .form-control:focus {
-  box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.2);
-  border-color: #764ba2;
+  box-shadow: none;
+  border-color: #02a763;
 }
 
-.btn-success {
-  background-color: #28a745;
-  border: none;
-  padding: 12px;
-  font-weight: 600;
-  border-radius: 8px;
-  width: 100%;
-  margin-top: 10px;
-}
-
-.btn-success:hover {
-  background-color: #218838;
-}
-
-.btn-success:disabled {
-  background-color: #94d3a2;
+.alert {
+  border-radius: 5px;
+  font-family: 'Poppins', sans-serif;
 }
